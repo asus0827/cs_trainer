@@ -9,12 +9,12 @@ __pycache__/
 venv/
 env/
 
-# Runtime local data & user profiles
-data/*.db
-data/*.db-shm
-data/*.db-wal
-data/*.csv
-data/user_profile*.json
+# Personal training data, profiles & exports
+data/
+*.db
+*.db-shm
+*.db-wal
+cs_trainer_export_*.csv
 
 # IDE / OS
 .vscode/
