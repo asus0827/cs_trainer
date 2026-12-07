@@ -1,0 +1,328 @@
+[
+  {
+    "id": "cs_repeat_ad",
+    "module": "counter_strafe",
+    "drill_type": "cs_repeat",
+    "name": "急停重复训练 · AD 遇敌急停开火",
+    "short_name": "AD 遇敌急停",
+    "description": "模拟真实横拉遇敌：按提示方向横移（0.3~0.9s）后靶标突现，立刻反按急停并同步点射（G 键可切纯按键模式）。",
+    "weapon_id": "ak47",
+    "duration_sec": 60,
+    "target_reps": 20,
+    "params": {
+      "directions": "AD",
+      "min_hold_sec": 0.30,
+      "max_hold_sec": 0.90,
+      "require_fire": true,
+      "signal_mode": "visual_audio",
+      "stable_hold_ms": 65
+    }
+  },
+  {
+    "id": "cs_repeat_ws",
+    "module": "counter_strafe",
+    "drill_type": "cs_repeat",
+    "name": "急停重复训练 · WS 前压遇敌急停",
+    "short_name": "WS 前后急停",
+    "description": "模拟前压或后撤遇敌：W/S 移动中靶标突现，立刻反按急停并同步开火，告别纯呆板读条（G 键可切纯按键模式）。",
+    "weapon_id": "ak47",
+    "duration_sec": 60,
+    "target_reps": 20,
+    "params": {
+      "directions": "WS",
+      "min_hold_sec": 0.30,
+      "max_hold_sec": 0.90,
+      "require_fire": true,
+      "signal_mode": "visual_audio",
+      "stable_hold_ms": 65
+    }
+  },
+  {
+    "id": "cs_repeat_all",
+    "module": "counter_strafe",
+    "drill_type": "cs_repeat",
+    "name": "急停重复训练 · 四向/斜向遇敌急停",
+    "short_name": "四向+斜向急停",
+    "description": "随机 W/A/S/D 与 WA/WD/SA/SD 斜向移动中遇敌突现，锻炼全方向急停与同步出枪条件反射（G 键可切纯按键模式）。",
+    "weapon_id": "ak47",
+    "duration_sec": 75,
+    "target_reps": 24,
+    "params": {
+      "directions": "ALL_DIAG",
+      "min_hold_sec": 0.30,
+      "max_hold_sec": 0.95,
+      "require_fire": true,
+      "signal_mode": "visual_audio",
+      "stable_hold_ms": 65
+    }
+  },
+  {
+    "id": "cs_continuous_ad",
+    "module": "counter_strafe",
+    "drill_type": "cs_continuous",
+    "name": "急停连续训练 · 左右 AD 节奏循环",
+    "short_name": "连续 AD 急停",
+    "description": "持续 A->急停开枪->D->急停开枪节奏循环，配合鼠标反向锚定基准靶心。",
+    "weapon_id": "ak47",
+    "duration_sec": 45,
+    "target_reps": 0,
+    "params": {
+      "sub_mode": "ad_loop",
+      "metronome_bpm": 0,
+      "strafe_spray": false,
+      "target_distance": 900.0
+    }
+  },
+  {
+    "id": "cs_continuous_spray",
+    "module": "counter_strafe",
+    "drill_type": "cs_continuous",
+    "name": "急停连续训练 · 压枪伴随 AD 移动",
+    "short_name": "压枪 AD 移动",
+    "description": "模拟近中距离交火中压枪/短连发与左右 AD 位移切换，同步控制弹道与准星补偿。",
+    "weapon_id": "ak47",
+    "duration_sec": 45,
+    "target_reps": 0,
+    "params": {
+      "sub_mode": "strafe_spray",
+      "metronome_bpm": 0,
+      "strafe_spray": true,
+      "target_distance": 750.0
+    }
+  },
+  {
+    "id": "aim_01_gridshot",
+    "module": "aim",
+    "drill_type": "static_dots",
+    "name": "1. 点小球 · 经典静态定位",
+    "short_name": "点小球",
+    "description": "同屏多目标静态定位点击，强化手臂大拉、手腕微调精度与空间角距离肌肉记忆。",
+    "weapon_id": "usps",
+    "duration_sec": 45,
+    "target_reps": 0,
+    "params": {
+      "preset": "classic",
+      "target_count": 3,
+      "target_radius": 22.0,
+      "distance": 900.0,
+      "yaw_span_deg": 28.0,
+      "pitch_span_deg": 16.0,
+      "one_shot_kill": true
+    }
+  },
+  {
+    "id": "aim_01_micro",
+    "module": "aim",
+    "drill_type": "static_dots",
+    "name": "1B. 点小球 · 精密小点微调",
+    "short_name": "精密小点",
+    "description": "远距离爆头级迷你目标，专攻极致手腕微调与低过冲定准星控制。",
+    "weapon_id": "usps",
+    "duration_sec": 45,
+    "target_reps": 0,
+    "params": {
+      "preset": "micro",
+      "target_count": 3,
+      "target_radius": 9.5,
+      "distance": 1100.0,
+      "yaw_span_deg": 18.0,
+      "pitch_span_deg": 10.0,
+      "one_shot_kill": true
+    }
+  },
+  {
+    "id": "aim_02_headshot_line",
+    "module": "aim",
+    "drill_type": "headshot_line",
+    "name": "2. 爆头线练习",
+    "short_name": "爆头线练习",
+    "description": "模拟平地与掩体转角高度，保持准星锁定敌方头部水平线并快速水平微调爆头。",
+    "weapon_id": "ak47",
+    "duration_sec": 45,
+    "target_reps": 0,
+    "params": {
+      "distance": 950.0,
+      "show_guide_line": true,
+      "moving_targets": true,
+      "head_only_score": true,
+      "yaw_span_deg": 32.0
+    }
+  },
+  {
+    "id": "aim_03_full_spray",
+    "module": "aim",
+    "drill_type": "spray_control",
+    "name": "3. 压枪弹道训练（完整弹匣）",
+    "short_name": "压枪弹道",
+    "description": "完整弹匣标准步枪弹道跟随与抵消训练（自动适配 AK/M4A4 30 发与 M4A1-S 20 发），三档渐进辅助与分段复盘。",
+    "weapon_id": "ak47",
+    "duration_sec": 60,
+    "target_reps": 5,
+    "params": {
+      "shots_per_round": 30,
+      "distance": 800.0,
+      "assist_level": 1,
+      "moving_target": false
+    }
+  },
+  {
+    "id": "aim_04_burst8",
+    "module": "aim",
+    "drill_type": "burst_8",
+    "name": "4. 前八发压枪训练",
+    "short_name": "前八发压枪",
+    "description": "聚焦 CS 步枪最具性价比的前 8 发黄金控枪期，强化首发锁头、平滑下压与多点位停顿重置。",
+    "weapon_id": "ak47",
+    "duration_sec": 60,
+    "target_reps": 16,
+    "params": {
+      "shots_per_round": 8,
+      "distance": 950.0,
+      "assist_level": 1,
+      "yaw_span_deg": 26.0
+    }
+  },
+  {
+    "id": "aim_05_awp_hold",
+    "module": "aim",
+    "drill_type": "awp_hold",
+    "name": "5. AWP 架枪训练",
+    "short_name": "AWP 架枪",
+    "description": "还原单/双倍开镜视野，面对门缝横拉、大拉、蹲拉与假晃肩探诱骗，练反应狙与防骗枪定力。",
+    "weapon_id": "awp",
+    "duration_sec": 60,
+    "target_reps": 20,
+    "params": {
+      "gap_width": 95.0,
+      "distance": 1150.0,
+      "bait_chance": 0.25,
+      "min_delay_sec": 0.7,
+      "max_delay_sec": 2.3
+    }
+  },
+  {
+    "id": "aim_06_strafe_shoot",
+    "module": "aim",
+    "drill_type": "strafe_shoot",
+    "name": "6. 急停开枪综合训练",
+    "short_name": "急停开枪综合",
+    "description": "急停与瞄准实战闭环：持续移动遇敌->急停刹车->拉枪爆头，超速移动开枪真实扩散惩罚。",
+    "weapon_id": "ak47",
+    "duration_sec": 60,
+    "target_reps": 0,
+    "params": {
+      "distance": 950.0,
+      "require_movement": true,
+      "max_stationary_sec": 0.75,
+      "yaw_span_deg": 28.0
+    }
+  },
+  {
+    "id": "aim_07_cleanliness",
+    "module": "aim",
+    "drill_type": "cleanliness_drill",
+    "name": "7. 瞄准干净利落度专项",
+    "short_name": "干净利落度",
+    "description": "专治拉过头与多余微调：实时判定 Clean/Dirty 击杀并留存彩色轨迹，锤炼一镜到位质感。",
+    "weapon_id": "usps",
+    "duration_sec": 45,
+    "target_reps": 0,
+    "params": {
+      "target_radius": 14.0,
+      "distance": 950.0,
+      "yaw_span_deg": 28.0,
+      "pitch_span_deg": 14.0,
+      "one_tap_only": true,
+      "clean_path_threshold": 0.86,
+      "max_hesitation_ms": 220.0
+    }
+  },
+  {
+    "id": "aim_08_endurance",
+    "module": "aim",
+    "drill_type": "endurance",
+    "name": "8. 手部耐力训练",
+    "short_name": "手部耐力",
+    "description": "3 分钟中长时复合稳态训练，每 30 秒切片追踪耐力衰减并实时监测疲劳微颤、防动作变形。",
+    "weapon_id": "ak47",
+    "duration_sec": 180,
+    "target_reps": 0,
+    "params": {
+      "segment_sec": 30,
+      "fatigue_drop_pct": 15.0,
+      "distance": 950.0,
+      "target_radius": 16.0
+    }
+  },
+  {
+    "id": "aim_09_tracking",
+    "module": "aim",
+    "drill_type": "tracking",
+    "name": "9. 动态目标追踪与晃身跟枪",
+    "short_name": "动态跟枪追踪",
+    "description": "目标按 CS 真实移速高速 AD 晃身与变速急停，训练平滑跟枪与移动靶单点爆头。",
+    "weapon_id": "usps",
+    "duration_sec": 45,
+    "target_reps": 0,
+    "params": {
+      "distance": 850.0,
+      "target_speed": 220.0,
+      "strafe_change_min": 0.28,
+      "strafe_change_max": 0.95,
+      "tracking_mode": "hybrid"
+    }
+  },
+  {
+    "id": "aim_10_target_switch",
+    "module": "aim",
+    "drill_type": "target_switch",
+    "name": "10. 多目标快速转火与压枪转火",
+    "short_name": "多目标转火",
+    "description": "同屏刷出 3 个分散人形靶，练习击杀首靶后干脆快速转火清场与连续压枪转火。",
+    "weapon_id": "ak47",
+    "duration_sec": 45,
+    "target_reps": 0,
+    "params": {
+      "cluster_size": 3,
+      "distance": 900.0,
+      "yaw_span_deg": 32.0
+    }
+  },
+  {
+    "id": "aim_11_micro_adjust",
+    "module": "aim",
+    "drill_type": "micro_adjust",
+    "name": "11. 精准微调专项训练",
+    "short_name": "精准微调",
+    "description": "始终在当前准星 1.6°~5.0° 紧邻区域刷新爆头级微小目标，专攻手腕与指尖小幅度精准修正（G 键切全向/水平爆头）。",
+    "weapon_id": "usps",
+    "duration_sec": 45,
+    "target_reps": 0,
+    "params": {
+      "distance": 950.0,
+      "target_radius": 7.0,
+      "min_angle_deg": 1.6,
+      "max_angle_deg": 5.0,
+      "sub_mode": "omni",
+      "one_shot_kill": true
+    }
+  },
+  {
+    "id": "aim_12_mouse_control",
+    "module": "aim",
+    "drill_type": "mouse_control",
+    "name": "12. 鼠标控制力训练（平滑控枪）",
+    "short_name": "鼠标控制力",
+    "description": "靶球沿水平匀速、8 字曲线与平滑弧线连续运动，量化在靶率、核心锁心率、速度匹配度与手部抖动（G 键切轨迹）。",
+    "weapon_id": "usps",
+    "duration_sec": 60,
+    "target_reps": 0,
+    "params": {
+      "distance": 850.0,
+      "target_radius": 16.0,
+      "core_ratio": 0.48,
+      "pattern": "mixed",
+      "base_speed": 175.0
+    }
+  }
+]

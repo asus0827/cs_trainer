@@ -1,0 +1,54 @@
+[
+  {
+    "id": "warmup_10m",
+    "name": "10 分钟高效赛前热身套餐",
+    "description": "快速唤醒急停条件反射、基础定位、爆头线意识与前八发压枪手感，排位前最佳选择。",
+    "rest_between_sec": 15,
+    "items": [
+      { "drill_id": "cs_repeat_ad", "duration_sec": 60 },
+      { "drill_id": "aim_01_gridshot", "duration_sec": 90 },
+      { "drill_id": "aim_02_headshot_line", "duration_sec": 90 },
+      { "drill_id": "aim_04_burst8", "duration_sec": 90 },
+      { "drill_id": "aim_06_strafe_shoot", "duration_sec": 150 }
+    ]
+  },
+  {
+    "id": "fundamentals_25m",
+    "name": "25 分钟核心基本功提升套餐",
+    "description": "系统打磨 AD/WS 急停、连续节奏、瞄准干净利落度、前八发与完整 30 发压枪及实战综合。",
+    "rest_between_sec": 20,
+    "items": [
+      { "drill_id": "cs_repeat_ad", "duration_sec": 120 },
+      { "drill_id": "cs_repeat_ws", "duration_sec": 90 },
+      { "drill_id": "cs_continuous_ad", "duration_sec": 150 },
+      { "drill_id": "aim_07_cleanliness", "duration_sec": 240 },
+      { "drill_id": "aim_04_burst8", "duration_sec": 210 },
+      { "drill_id": "aim_03_full_spray", "duration_sec": 210 },
+      { "drill_id": "aim_06_strafe_shoot", "duration_sec": 300 }
+    ]
+  },
+  {
+    "id": "awp_specialist",
+    "name": "AWP 狙击手专项套餐",
+    "description": "精密小点微调 + 急停定准 + AWP 窄缝防骗枪架点 + 动态追踪反应综合强化。",
+    "rest_between_sec": 15,
+    "items": [
+      { "drill_id": "aim_11_micro_adjust", "duration_sec": 120 },
+      { "drill_id": "cs_repeat_ad", "duration_sec": 90 },
+      { "drill_id": "aim_05_awp_hold", "duration_sec": 300 },
+      { "drill_id": "aim_09_tracking", "duration_sec": 120 }
+    ]
+  },
+  {
+    "id": "precision_control_12m",
+    "name": "12 分钟极致微调与鼠标控制力套餐",
+    "description": "先以平滑控枪消除手部抖动与发力僵硬，再衔接准星邻域精准微调、干净利落度与遇敌急停开火。",
+    "rest_between_sec": 15,
+    "items": [
+      { "drill_id": "aim_12_mouse_control", "duration_sec": 180 },
+      { "drill_id": "aim_11_micro_adjust", "duration_sec": 180 },
+      { "drill_id": "aim_07_cleanliness", "duration_sec": 180 },
+      { "drill_id": "cs_repeat_ad", "duration_sec": 120 }
+    ]
+  }
+]
