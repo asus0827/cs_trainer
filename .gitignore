@@ -21,3 +21,6 @@ data/user_profile*.json
 .idea/
 .DS_Store
 Thumbs.db
+
+# Local issue notes
+issue/
